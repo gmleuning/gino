@@ -12,6 +12,7 @@
   import PreferencesDialog from "./lib/PreferencesDialog.svelte";
   import MenuBar, { type Menu, type MenuItem } from "./lib/MenuBar.svelte";
   import Logotype from "./lib/Logotype.svelte";
+  import paintedLogo from "./assets/gino-painted.webp";
   import ToolIcon from "./lib/ToolIcon.svelte";
   import WindowControls from "./lib/WindowControls.svelte";
 
@@ -337,7 +338,7 @@
     {:else}
       <div class="empty">
         <div>
-          <div class="logotype"><Logotype /></div>
+          <img class="painted" src={paintedLogo} alt="Gino" draggable="false" />
           <p>Make a new zine, or open a <code>.zine</code> folder.</p>
           <button onclick={() => (showNew = true)}>New…</button>
           <button onclick={() => openDocument()}>Open…</button>

@@ -3,8 +3,9 @@
   --paper: #ffffff;
   --desk: #7b7f79;                 /* grey of the card's ground */
   --desk-grain: url("./assets/desk-field.jpg");
-  --opening: #d03d1c;              /* the opening screen: Lo Sport cover red */
-  --opening-grain: url("./assets/desk-field-red.jpg");
+  --opening: #e6e3dc;              /* the opening screen: the sheet the logo was painted on */
+  --opening-grain: url("./assets/desk-field-paper.jpg");
+  --opening-ink: #4a4c47;
   --ink: #1b1c1a;
   --muted: #62655f;
   --line: #d4d3cc;
@@ -40,6 +41,7 @@
   --desk-grain: url("./assets/desk-field-dark.jpg");
   --opening: #2a2826;
   --opening-grain: url("./assets/desk-field-dark.jpg");
+  --opening-ink: #a19b8d;
   --ink: #ece6d6;
   --muted: #a19b8d;
   --line: #383531;
@@ -761,14 +763,16 @@ input[type="radio"] {
   background: var(--opening) var(--opening-grain) center / auto no-repeat;
 }
 .empty {
-  color: var(--status-ink);
+  color: var(--opening-ink);
 }
-.empty .logotype svg {
-  height: 96px;
+/* The painted logo, photographed (assets/gino-painted.webp, from assets/logo remit.jpg). */
+.empty .painted {
+  height: 170px;
   width: auto;
-  color: var(--mark);
   display: block;
-  margin: 0 auto 18px;
+  margin: 0 auto 22px;
+  user-select: none;
+  -webkit-user-drag: none;
 }
 
 /* ---------- side panels (Cartolina) ---------- */
